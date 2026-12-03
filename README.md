@@ -133,6 +133,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Anishkotian/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Anishkotian/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Anishkotian/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3668-restore-finishing-order](https://github.com/Anishkotian/DSA/tree/master/3668-restore-finishing-order) |
 | [3676-count-bowl-subarrays](https://github.com/Anishkotian/DSA/tree/master/3676-count-bowl-subarrays) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Anishkotian/DSA/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3693-climbing-stairs-ii](https://github.com/Anishkotian/DSA/tree/master/3693-climbing-stairs-ii) |
@@ -296,6 +297,7 @@
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Anishkotian/DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Anishkotian/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Anishkotian/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3668-restore-finishing-order](https://github.com/Anishkotian/DSA/tree/master/3668-restore-finishing-order) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Anishkotian/DSA/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3889-mirror-frequency-distance](https://github.com/Anishkotian/DSA/tree/master/3889-mirror-frequency-distance) |
 ## Math
