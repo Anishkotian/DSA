@@ -423,6 +423,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0086-partition-list](https://github.com/Anishkotian/DSA/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Anishkotian/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Anishkotian/DSA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Minimax
@@ -437,6 +438,7 @@
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Anishkotian/DSA/tree/master/0016-3sum-closest) |
+| [0086-partition-list](https://github.com/Anishkotian/DSA/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Anishkotian/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Anishkotian/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Anishkotian/DSA/tree/master/0344-reverse-string) |
