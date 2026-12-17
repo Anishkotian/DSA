@@ -77,6 +77,7 @@
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Anishkotian/DSA/tree/master/0016-3sum-closest) |
+| [0040-combination-sum-ii](https://github.com/Anishkotian/DSA/tree/master/0040-combination-sum-ii) |
 | [0059-spiral-matrix-ii](https://github.com/Anishkotian/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Anishkotian/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Anishkotian/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -171,6 +172,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Anishkotian/DSA/tree/master/0022-generate-parentheses) |
+| [0040-combination-sum-ii](https://github.com/Anishkotian/DSA/tree/master/0040-combination-sum-ii) |
 | [2305-fair-distribution-of-cookies](https://github.com/Anishkotian/DSA/tree/master/2305-fair-distribution-of-cookies) |
 ## Bit Manipulation
 |  |
