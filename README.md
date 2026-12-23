@@ -81,6 +81,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/Anishkotian/DSA/tree/master/0016-3sum-closest) |
 | [0040-combination-sum-ii](https://github.com/Anishkotian/DSA/tree/master/0040-combination-sum-ii) |
+| [0048-rotate-image](https://github.com/Anishkotian/DSA/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Anishkotian/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Anishkotian/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Anishkotian/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -324,6 +325,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Anishkotian/DSA/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Anishkotian/DSA/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/Anishkotian/DSA/tree/master/0060-permutation-sequence) |
 | [0149-max-points-on-a-line](https://github.com/Anishkotian/DSA/tree/master/0149-max-points-on-a-line) |
 | [0172-factorial-trailing-zeroes](https://github.com/Anishkotian/DSA/tree/master/0172-factorial-trailing-zeroes) |
@@ -423,6 +425,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Anishkotian/DSA/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Anishkotian/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0200-number-of-islands](https://github.com/Anishkotian/DSA/tree/master/0200-number-of-islands) |
 | [0778-swim-in-rising-water](https://github.com/Anishkotian/DSA/tree/master/0778-swim-in-rising-water) |
