@@ -331,6 +331,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/Anishkotian/DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Anishkotian/DSA/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/Anishkotian/DSA/tree/master/0223-rectangle-area) |
+| [0319-bulb-switcher](https://github.com/Anishkotian/DSA/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Anishkotian/DSA/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anishkotian/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Anishkotian/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -592,4 +593,8 @@
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/Anishkotian/DSA/tree/master/0334-increasing-triplet-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Anishkotian/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
